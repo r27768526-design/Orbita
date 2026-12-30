@@ -1,8 +1,0 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.study.orbit.diary" android:versionCode="7" android:versionName="1.0">
- <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="37"/>
- <uses-permission android:name="android.permission.INTERNET"/>
- <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="Орбита" android:icon="@drawable/icon" android:theme="@android:style/Theme.Material.NoActionBar">
- <provider android:name=".Files" android:authorities="dev.study.orbit.diary.files" android:exported="false" android:grantUriPermissions="true"/>
- <activity android:name=".Diary" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden" android:windowSoftInputMode="adjustResize">
- <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
- </activity></application></manifest>
